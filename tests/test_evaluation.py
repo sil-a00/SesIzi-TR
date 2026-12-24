@@ -100,9 +100,13 @@ def test_project_annotations_are_valid():
 
     from src.evaluation import ANNOTATION_DIR
 
-    paths = sorted(ANNOTATION_DIR.glob("*.json"))
+    from pathlib import Path
 
-    assert paths
+    # Always validate the public example and any locally supplied annotations.
+    fixture = Path(__file__).parent / "fixtures" / "example.json"
+    paths = [fixture, *sorted(ANNOTATION_DIR.glob("*.json"))]
+
+    assert fixture.is_file()
 
     for path in paths:
         annotation = load_annotation(path)

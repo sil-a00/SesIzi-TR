@@ -1,0 +1,14 @@
+{
+  "audio_file": "example.wav",
+  "transcript": "Bugün ses analizi yaptık.",
+  "keywords": [
+    {
+      "keyword": "ses analizi",
+      "start": 0.5,
+      "end": 1.4
+    }
+  ],
+  "distractors": [
+    "telefon"
+  ]
+}
