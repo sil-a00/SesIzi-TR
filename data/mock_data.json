@@ -1,0 +1,45 @@
+
+[
+    {
+        "word": "Bugün",
+        "start": 0.50,
+        "end": 1.10,
+        "confidence": 0.98
+    },
+    {
+        "word": "bilgisayar",
+        "start": 1.20,
+        "end": 2.10,
+        "confidence": 0.96
+    },
+    {
+        "word": "mühendisliği",
+        "start": 2.20,
+        "end": 3.40,
+        "confidence": 0.94
+    },
+    {
+        "word": "ve",
+        "start": 3.50,
+        "end": 3.70,
+        "confidence": 0.99
+    },
+    {
+        "word": "yapay",
+        "start": 3.80,
+        "end": 4.30,
+        "confidence": 0.97
+    },
+    {
+        "word": "zekâ",
+        "start": 4.40,
+        "end": 5.00,
+        "confidence": 0.95
+    },
+    {
+        "word": "bilgisayar",
+        "start": 8.20,
+        "end": 9.10,
+        "confidence": 0.92
+    }
+]
